@@ -4,9 +4,9 @@
   "description": "QuickLendX Backend API Service",
   "main": "dist/index.js",
   "scripts": {
-    "build": "node initiate && tsc",
-    "dev": "node initiate && tsx watch src/index.ts",
-    "start": "node initiate && node dist/index.js",
+    "build": "node init && node initiate && tsc",
+    "dev": "node init && node initiate && tsx watch src/index.ts",
+    "start": "node init && node initiate && node dist/index.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
